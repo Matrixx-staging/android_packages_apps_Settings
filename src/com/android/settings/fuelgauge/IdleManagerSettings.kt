@@ -1253,7 +1253,7 @@ private fun AddAppDialog(
                         onValueChange = { search = it },
                         modifier = Modifier.fillMaxWidth(),
                         label = {
-                            Text(stringResource(R.string.search_apps))
+                            Text(stringResource(R.string.action_search_apps))
                         },
                         singleLine = true
                     )
